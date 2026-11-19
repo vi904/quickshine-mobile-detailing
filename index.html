@@ -2,13 +2,648 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Professional mobile car detailing at your doorstep. Enjoy convenient, quality vehicle detailing services at your preferred location." />
+    <title>QuickShine Mobile Detailing | Professional Car Detailing</title>
+
+    <!--Styling link-->
+    <link rel="stylesheet" href="style.css" />
+
+    <!--Script link-->
+    <script src="script.js" defer></script>
+
 </head>
 
 <body>
+    <!-- HEADER -->
+    <header class="site-header">
 
+        <!-- Header Container -->
+        <div class="header-container">
+            <a class="brand" href="#home">
+                <img src="assets/brand/quickshine-logo-reversed.svg" alt="QuickShine Mobile Detailing" />
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="header-menu">
+
+                <span class="menu-toggle-icon" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+            </button>
+
+            <div class="header-menu" id="header-menu">
+                <nav id="primary-navigation" aria-label="Main navigation">
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#packages">Packages</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <a href="#quote" class="quote-button">Request a Quote</a>
+            </div>
+        </div>
+
+    </header>
+
+    <!--MAIN PAGE CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-container">
+
+                <!-- Left Column: Copy & CTA'S -->
+                <div class="hero-content">
+                    <p class="hero-eyebrow">Mobile Car Detailing Specialists</p>
+                    <h1 class="hero-title">Your Car Deserves More Than Just a Wash.</h1>
+                    <p class="hero-description">Professional mobile car detailing, delivered to your doorstep. Enjoy a
+                        cleaner, fresher vehicle
+                        without the inconvenience of visiting a detailing centre.
+                    </p>
+
+                    <!-- CTA Action Buttons-->
+                    <div class="hero-actions">
+                        <!-- Primary CTA -->
+                        <a href="#quote" class="btn btn-primary">Request a Quote</a>
+                        <!-- Secondary CTA -->
+                        <a href="#services" class="btn btn-secondary">Explore Our Services</a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <ul class="hero-trust-list">
+                        <li>We come to your location</li>
+                        <li>Self-contained water &amp; power</li>
+                        <li>100% Satisfaction focused</li>
+                    </ul>
+
+                </div>
+
+                <!-- Right Column: Visual -->
+                <div class="hero-image-wrapper">
+                    <img src="assets/images/hero-detailing.jpg"
+                        alt="Professional automotive detailer precision-polishing a black car" class="hero-image" />
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+        <section class="services" id="services">
+            <div class="services-container">
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <p class="section-eyebrow">What We Offer</p>
+                    <h2 class="section-title">Comprehensive Mobile Detailing Services</h2>
+                    <p class="section-description">
+                        Professional car care treatments performed directly at your home or workplace
+                        using our self-contained mobile unit.
+                    </p>
+                </div>
+
+                <!-- Service Cards Grid -->
+                <div class="services-grid">
+
+                    <!-- Card 1: Exterior -->
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <!-- Clean Sparkle / Car Icon -->
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" />
+                                <circle cx="7" cy="17" r="2" />
+                                <path d="M9 17h6" />
+                                <circle cx="17" cy="17" r="2" />
+                            </svg>
+                        </div>
+
+                        <h3 class="service-title">Exterior Detailing</h3>
+
+                        <p class="service-summary">
+                            Restore gloss and protect your vehicle’s clear coat against environmental elements.
+                        </p>
+
+                        <ul class="service-list">
+                            <li>Multi-stage safe hand wash</li>
+                            <li>Deep wheel &amp; tire cleansing</li>
+                            <li>Streak-free window treatment</li>
+                            <li>Protective paint sealant application</li>
+                        </ul>
+
+                        <a href="#quote" class="service-link">
+                            <span>Request Quote</span>
+                            <span class="service-link-arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </article>
+
+
+                    <!-- Card 2: Interior -->
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">
+                            <!-- Vacuum / Extraction Nozzle Icon -->
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 21h18" />
+                                <path d="M5 21l3-6h8l3 6" />
+                                <path d="M12 15V3" />
+                                <path d="M9 3h6" />
+                            </svg>
+                        </div>
+
+                        <h3 class="service-title">Interior Detailing</h3>
+
+                        <p class="service-summary">
+                            Deep sanitation and odor removal to restore a healthy, fresh cabin environment.
+                        </p>
+
+                        <ul class="service-list">
+                            <li>High-temp steam sanitation</li>
+                            <li>Deep upholstery &amp; carpet extraction</li>
+                            <li>Leather cleaning &amp; conditioning</li>
+                            <li>Dashboard &amp; trim rejuvenation</li>
+                        </ul>
+
+                        <a href="#quote" class="service-link">
+                            <span>Request Quote</span>
+                            <span class="service-link-arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </article>
+
+
+                    <!-- Card 3: Full (Featured) -->
+                    <article class="service-card featured">
+                        <span class="service-badge">Most Popular</span>
+
+                        <div class="service-icon" aria-hidden="true">
+                            <!-- Shield / Crown Icon -->
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="service-title">Full Detailing</h3>
+
+                        <p class="service-summary">
+                            The complete package combining full interior rejuvenation with exterior protection.
+                        </p>
+
+                        <ul class="service-list">
+                            <li>Includes full exterior treatment</li>
+                            <li>Includes complete interior deep clean</li>
+                            <li>Clay bar decontamination treatment</li>
+                            <li>Engine bay wipe-down &amp; dressing</li>
+                        </ul>
+
+                        <a href="#quote" class="service-link">
+                            <span>Request Quote</span>
+                            <span class="service-link-arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!--PROCESS HEADER-->
+        <section class="process" id="process">
+            <div class="process-container">
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <p class="section-eyebrow">How it works</p>
+                    <h2 class="section-title">Professional Detailing in 3 Simple Steps</h2>
+                    <p class="section-description">
+                        We bring the detailing studio directly to your driveway or office. No waiting rooms,
+                        no lost time.
+                    </p>
+                </div>
+
+                <!-- Process Cards Grid -->
+                <div class="process-grid">
+
+                    <!-- Card 1: Step 01 -->
+                    <article class="process-card">
+                        <span class="step-number">01</span>
+
+                        <h3 class="process-title">Choose &amp; Schedule</h3>
+
+                        <p class="process-description">
+                            Select the package that fits your vehicle and pick a convenient date, time,
+                            and location through our easy quotation form.
+                        </p>
+                    </article>
+
+
+                    <!-- Card 2: Step 02 -->
+                    <article class="process-card">
+                        <span class="step-number">02</span>
+
+                        <h3 class="process-title">We Arrive Equipped</h3>
+
+                        <p class="process-description">
+                            Our mobile van arrives on-site completely self-contained with onboard purified water,
+                            electricity, and professional equipment.
+                        </p>
+                    </article>
+
+                    <!-- Card 3: Step 03 -->
+                    <article class="process-card">
+                        <span class="step-number">03</span>
+
+                        <h3 class="process-title">Inspect &amp; Enjoy</h3>
+
+                        <p class="process-description">
+                            We conduct a final walk-around inspection together to ensure showroom standards
+                            before you drive off with peace of mind.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PACKAGES SECTION -->
+        <section class="packages" id="packages">
+            <div class="packages-container">
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <p class="section-eyebrow">Pricing &amp; Plans</p>
+                    <h2 class="section-title">Transparent Packages, No Hidden Fees</h2>
+                    <p class="section-description">
+                        Select a detailing package designed for your vehicle's condition.
+                        Every package includes our fully self-contained mobile on-site service.
+                    </p>
+                </div>
+
+                <!-- Packages Grid -->
+                <div class="packages-grid">
+
+                    <!-- Package 1: Basic -->
+                    <article class="package-card">
+                        <div class="package-header">
+                            <h3 class="package-title">Basic Clean</h3>
+                            <p class="package-subtitle">Essential maintenance wash for well-kept vehicles.</p>
+
+                            <div class="package-price">
+                                <span class="currency">$</span>
+                                <span class="amount">89</span>
+                                <span class="period">/ starting</span>
+                            </div>
+                        </div>
+
+                        <ul class="package-features">
+                            <li>Multi-stage exterior hand wash</li>
+                            <li>Wheel face &amp; tire shine</li>
+                            <li>Complete interior vacuum</li>
+                            <li>Dashboard &amp; console wipe down</li>
+                            <li>Streak-free window cleaning</li>
+                        </ul>
+
+                        <a href="#quote" class="btn btn-secondary package-btn">Select Basic</a>
+                    </article>
+
+                    <!-- Package 2: Premium (Featured / Best Value) -->
+                    <article class="package-card popular">
+                        <span class="package-badge">Best Value</span>
+                        <div class="package-header">
+                            <h3 class="package-title">Premium Detail</h3>
+                            <p class="package-subtitle">Our most popular deep clean and paint protection package.</p>
+
+                            <div class="package-price">
+                                <span class="currency">$</span>
+                                <span class="amount">179</span>
+                                <span class="period">/ starting</span>
+                            </div>
+                        </div>
+
+                        <ul class="package-features">
+                            <li>Everything in Basic Clean</li>
+                            <li>Paint decontamination &amp; clay bar</li>
+                            <li>High-temp steam vent &amp; seat sanitize</li>
+                            <li>Leather cleaning &amp; conditioning</li>
+                            <li>3-month synthetic paint sealant</li>
+                        </ul>
+
+                        <a href="#quote" class="btn btn-primary package-btn">Select Premium</a>
+                    </article>
+
+                    <!-- Package 3: Complete -->
+                    <article class="package-card">
+                        <div class="package-header">
+                            <h3 class="package-title">Complete Showroom</h3>
+                            <p class="package-subtitle">The ultimate top-to-bottom vehicle rejuvenation.</p>
+
+                            <div class="package-price">
+                                <span class="currency">$</span>
+                                <span class="amount">289</span>
+                                <span class="period">/ starting</span>
+                            </div>
+                        </div>
+
+                        <ul class="package-features">
+                            <li>Everything in Premium Detail</li>
+                            <li>Single-stage machine paint polish</li>
+                            <li>Deep carpet shampoo &amp; hot extraction</li>
+                            <li>Engine bay wash &amp; dressing</li>
+                            <li>6-month ceramic gloss protection</li>
+                        </ul>
+
+                        <a href="#quote" class="btn btn-secondary package-btn">Select Complete</a>
+                    </article>
+
+                </div>
+
+                <!-- Commercial Disclaimer -->
+                <p class="packages-disclaimer">
+                    * Estimated starting rates based on standard sedan size. Pricing may adjust based on vehicle size
+                    (SUV/Truck) and interior condition.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- QUOTATION FORM SECTION -->
+        <section class="quote-section" id="quote">
+            <div class="quote-container">
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <p class="section-eyebrow">Instant Estimation</p>
+                    <h2 class="section-title">Request Your Detailing Quotation</h2>
+                    <p class="section-description">
+                        Tell us about your vehicle and preferred service location. We will review your request
+                        and confirm your appointment details.
+                    </p>
+                </div>
+
+                <!-- Form Card Wrapper -->
+                <div class="quote-card">
+
+                    <!-- Success Feedback State (Hidden by default) -->
+                    <div class="form-feedback is-hidden" id="form-feedback" aria-live="polite">
+                        <div class="feedback-icon" aria-hidden="true">✓</div>
+                        <h3 class="feedback-title">Quotation Request Received!</h3>
+                        <p class="feedback-message" id="feedback-message">
+                            Thank you! Your demo quotation request has been processed. In a live system,
+                            our team would confirm your booking via phone or email within 2 hours.
+                        </p>
+                        <button type="button" class="btn btn-primary" id="btn-reset-form">
+                            Submit Another Request
+                        </button>
+                    </div>
+
+                    <!-- The Interactive Form -->
+                    <form class="quote-form" id="quote-form" novalidate>
+
+                        <!-- Row 1: Name & Email -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="full-name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="full-name" name="fullName" placeholder="e.g. Alex Johnson"
+                                    autocomplete="name" />
+                                <span class="error-text" id="name-error" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="e.g. alex@example.com"
+                                    autocomplete="email" />
+                                <span class="error-text" id="email-error" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Phone & Vehicle Type -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="phone" name="phone" placeholder="e.g. +234 955-019-2834"
+                                    autocomplete="tel" />
+                                <span class="error-text" id="phone-error" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="vehicle-type">Vehicle Type <span class="required">*</span></label>
+                                <select id="vehicle-type" name="vehicleType">
+                                    <option value="">Select vehicle type...</option>
+                                    <option value="sedan">Sedan / Coupe / Hatchback</option>
+                                    <option value="suv">Compact SUV / Crossover</option>
+                                    <option value="truck">Full-Size SUV / Truck / Van</option>
+                                </select>
+                                <span class="error-text" id="vehicle-error" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Selected Package & Preferred Date -->
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="package-select">Selected Package <span class="required">*</span></label>
+                                <select id="package-select" name="packageSelect">
+                                    <option value="">Select a package...</option>
+                                    <option value="basic">Basic Clean ($89)</option>
+                                    <option value="premium">Premium Detail ($179)</option>
+                                    <option value="complete">Complete Showroom ($289)</option>
+                                </select>
+                                <span class="error-text" id="package-error" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="service-date">Preferred Date <span class="required">*</span></label>
+                                <input type="date" id="service-date" name="serviceDate" />
+                                <span class="error-text" id="date-error" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <!-- Row 4: Service Location -->
+                        <div class="form-group">
+                            <label for="location">Service Location / Address <span class="required">*</span></label>
+                            <input type="text" id="location" name="location"
+                                placeholder="e.g. 123 Maple Street, City (Driveway or Workplace)" />
+                            <span class="error-text" id="location-error" aria-live="polite"></span>
+                        </div>
+
+                        <!-- Row 5: Notes (Optional) -->
+                        <div class="form-group">
+                            <label for="notes">Additional Vehicle Notes (Optional)</label>
+                            <textarea id="notes" name="notes" rows="3"
+                                placeholder="Tell us about specific pet hair, heavy stains, or gate access instructions..."></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary form-submit-btn">
+                            Request My Free Quotation
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FAQ SECTION -->
+        <section class="faq-section" id="faq">
+            <div class="faq-container">
+
+                <!-- Section Header -->
+                <div class="section-header">
+                    <p class="section-eyebrow">Got Questions?</p>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-description">
+                        Everything you need to know about our mobile detailing process, requirements, and policies.
+                    </p>
+                </div>
+
+                <!-- Accordion Wrapper -->
+                <div class="faq-accordion">
+
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-1">
+                            <span>Do I need to provide water and electricity?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-1">
+                            <p>
+                                No. Our mobile detailing vans are 100% self-contained with onboard purified water tanks
+                                and quiet generator power. We can detail your vehicle in driveways, parking lots,
+                                or office spaces without plugging into your utilities.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-2">
+                            <span>Do I need to be present during the entire detailing service?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-2">
+                            <p>
+                                You only need to be present at the start to hand over the keys and at the end for the
+                                walk-around inspection. Many of our clients have their cars detailed while they work
+                                at their office or relax at home.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-3">
+                            <span>How long does a detailing appointment take?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-3">
+                            <p>
+                                A Basic Clean takes approximately 1 to 1.5 hours. A Premium Detail takes 2.5 to 3.5
+                                hours,
+                                and a Complete Showroom overhaul can take 4 to 5 hours depending on vehicle size and
+                                paint
+                                condition.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Item 4 -->
+                    <div class="faq-item">
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-ans-4">
+                            <span>What happens in the event of bad weather?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-4">
+                            <p>
+                                If rain or extreme weather makes mobile detailing unsafe or impossible, we will contact
+                                you ahead of time to reschedule at your earliest convenience without any fee.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="site-footer" id="contact">
+            <div class="footer-container">
+
+                <div class="footer-grid">
+
+                    <!-- Column 1: Brand & Portfolio Disclaimer -->
+                    <div class="footer-brand-col">
+                        <a class="brand" href="#home">
+                            <img src="assets/brand/quickshine-logo-reversed.svg" alt="QuickShine Mobile Detailing" />
+                        </a>
+                        <p class="footer-tagline">
+                            Professional, convenient mobile vehicle detailing delivered to your doorstep.
+                        </p>
+                        <p class="footer-demo-notice">
+                            * Portfolio Demo Project: Built to demonstrate responsive design, accessibility, and modern
+                            vanilla
+                            JavaScript engineering.
+                        </p>
+                    </div>
+
+                    <!-- Column 2: Navigation Links -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#process">How It Works</a></li>
+                            <li><a href="#packages">Packages</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#quote">Request a Quote</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Contact & Hours -->
+                    <div class="footer-col">
+                        <h4 class="footer-heading">Contact &amp; Hours</h4>
+                        <ul class="footer-contact-list">
+                            <li>
+                                <span class="contact-label">Phone:</span>
+                                <a href="tel:5550192834">(555) 019-2834 <small>(Demo)</small></a>
+                            </li>
+                            <li>
+                                <span class="contact-label">Email:</span>
+                                <a href="mailto:contact@quickshine.demo">contact@quickshine.demo</a>
+                            </li>
+                            <li>
+                                <span class="contact-label">Service Area:</span>
+                                <span>Greater Metro Area (We come to you)</span>
+                            </li>
+                            <li>
+                                <span class="contact-label">Hours:</span>
+                                <span>Mon &ndash; Sat: 8:00 AM &ndash; 6:00 PM</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Bottom Copyright Bar -->
+                <div class="footer-bottom">
+                    <p>&copy; <span id="current-year"></span> QuickShine Mobile Detailing. All rights reserved.</p>
+                    <p class="footer-credits">Designed &amp; Developed with Semantic HTML, CSS3 &amp; Vanilla
+                        JavaScript.</p>
+                </div>
+
+            </div>
+        </footer>
+
+    </main>
 </body>
 
 </html>
