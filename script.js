@@ -31,6 +31,9 @@ const accordionBtns = document.querySelectorAll(".faq-question");
 
 const allInternalLinks = document.querySelectorAll('a[href^="#"]');
 
+// Smart Cross-Device Email Handler
+const smartEmailLink = document.querySelector("#smart-email-link");
+
 // ==============================================================
 // 2. APPLICATION STATES
 // ==============================================================
@@ -247,6 +250,27 @@ function loadDraft() {
   }
 }
 
+function initSmartEmail() {
+  if (!smartEmailLink) return;
+
+  smartEmailLink.addEventListener("click", (event) => {
+    // Detect mobile or tablet devices
+    const isMobileDevice = /Android|iPhone|iPad|iPod/i.test(
+      navigator.userAgent,
+    );
+
+    if (!isMobileDevice) {
+      // Laptop/Desktop: Prevent silent Windows failure and open Gmail web compose in a new tab
+      event.preventDefault();
+      window.open(
+        "https://mail.google.com/mail/?view=cm&fs=1&to=akandevictor89@gmail.com",
+        "_blank",
+      );
+    }
+    // If mobile/tablet: does nothing here, allowing the phone's native mailto: to open!
+  });
+}
+
 // ==============================================================
 // 4. EVENT LISTENERS
 // ==============================================================
@@ -364,6 +388,7 @@ preferredDateInput.addEventListener("change", () => {
 // 6. INITIALIZATION
 // ==============================================================
 loadDraft();
+initSmartEmail();
 
 const yearSpan = document.querySelector("#current-year");
 if (yearSpan) {

@@ -1110,6 +1110,28 @@ a {
     color: #747c85;
 }
 
+.contact-action-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.whatsapp-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #25D366 !important;
+    /* Official WhatsApp Green */
+    font-weight: 600;
+    font-size: 14px;
+    transition: opacity 0.2s ease;
+}
+
+.whatsapp-link:hover {
+    opacity: 0.85;
+}
+
 /* TABLET AND MOBILE (max-width: 768px) */
 @media (max-width: 768px) {
     .header-container {
@@ -1161,6 +1183,10 @@ a {
         padding: 24px 0 20px;
         /* Subtle separator from header bar */
         border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+        /* LANDSCAPE FIX: allow vertical scrolling if screen height is short */
+        max-height: calc(100vh - 80px);
+        overflow-y: auto;
     }
 
     /* Expanded navigation */

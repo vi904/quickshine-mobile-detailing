@@ -1,26 +1,30 @@
 # QuickShine Mobile Detailing
 
-A modern, responsive, high-converting landing page built for a fictional mobile automotive detailing service. Designed to communicate service offerings, package pricing, and customer convenience while driving quotation inquiries.
+A modern, responsive, high-converting landing page built for a mobile automotive detailing business. Designed to communicate premium service offerings, transparent package pricing in Nigerian Naira (₦), and customer convenience while driving quotation inquiries and direct bookings.
 
 ---
 
 ## 🌟 Live Demo
 
-_Deployed on Cloudflare Pages:_ **[Live Website Link Will Go Here]**
+_Deployed on Vercel:_ **[https://quickshine-mobile-detailing.vercel.app](https://quickshine-mobile-detailing.vercel.app)**  
+_(Replace this link if your Vercel URL is slightly different)_
 
 ---
 
 ## 📸 Overview
 
-QuickShine Mobile Detailing brings professional vehicle restoration directly to customers' driveways or workplaces. This project demonstrates core front-end software engineering competence using semantic HTML5, modern responsive CSS3, and vanilla JavaScript without external frameworks or libraries.
+QuickShine Mobile Detailing brings professional vehicle restoration directly to customers' driveways or workplaces across the Lagos Metro Area.
+
+This project demonstrates core front-end software engineering competence using **semantic HTML5**, modern **responsive CSS3**, and **vanilla JavaScript** without relying on frameworks or external UI libraries.
 
 ---
 
 ## 🛠️ Tech Stack
 
 - **HTML5:** Semantic landmark architecture (`<header>`, `<main>`, `<section>`, `<article>`, `<footer>`), accessible form controls, and ARIA attributes.
-- **CSS3:** Custom properties (CSS variables), Flexbox, CSS Grid, mobile-first responsive media queries, and smooth transitions.
-- **JavaScript (ES6+):** Pure vanilla JavaScript (DOM manipulation, asynchronous timers, form validation, and web storage).
+- **CSS3:** Custom properties (CSS variables), Flexbox, CSS Grid, mobile-first responsive media queries, landscape overflow safeguards, and smooth transitions.
+- **JavaScript (ES6+):** Pure vanilla JavaScript (DOM manipulation, asynchronous timers, form validation, device detection, and web storage).
+- **Deployment & Hosting:** Vercel (CI/CD connected to GitHub).
 
 ---
 
@@ -28,28 +32,37 @@ QuickShine Mobile Detailing brings professional vehicle restoration directly to 
 
 ### 1. Responsive Navigation & Page Transition System
 
-- Fully accessible mobile drawer navigation with focus restoration and `Escape` key handling.
-- Sticky header for uninterrupted conversion access.
-- Timed active-link indicator that underlines the current navigation section and automatically fades after 5 seconds of inactivity.
+- Fully accessible mobile drawer navigation with focus restoration, `Escape` key handling, and landscape-mode scrolling.
+- Sticky header for continuous conversion access while scrolling.
+- Timed active-link indicator that underlines the current navigation section and automatically fades after 5 seconds of navigation inactivity.
 - Global in-page anchor synchronization: clicking any in-page button (e.g., "Explore Our Services") synchronizes and highlights the corresponding header navigation item.
 
 ### 2. Interactive Lead-Generation Quotation Form
 
-- Comprehensive client-side form validation with real-time error clearance on keystrokes (`input` and `change` event listeners).
-- Custom accessible error messaging and visual error states.
-- Client-side confirmation state upon valid submission.
+- Comprehensive client-side form validation using the boolean flag pattern.
+- Real-time inline error clearing on keystrokes (`input` and `change` event listeners) to reward the user immediately upon typing valid data.
+- Accessible error announcements and instant visual error states.
+- Client-side confirmation feedback upon valid submission.
 
 ### 3. Form Draft Auto-Save (Persistence)
 
 - Utilizes the **Web Storage API (`localStorage`)** with event bubbling to automatically persist form draft data as the user types.
 - Restores in-progress quotation requests upon page reload or accidental tab closure.
-- Automatically purges saved draft data upon successful submission.
+- Automatically purges saved draft data from storage upon successful submission.
 
 ### 4. Accessible FAQ Accordion
 
 - Expandable/collapsible FAQ items built with accessible `<button>` triggers.
-- Dynamic `aria-expanded` synchronization and icon transforms.
+- Dynamic `aria-expanded` synchronization and icon rotation transforms.
 - Supports independent item toggling.
+
+### 5. Multi-Channel Contact & Smart Device Integration
+
+- **Direct Phone Dialing:** One-tap dialing for phone calls (`tel:+234...`).
+- **Instant WhatsApp Booking:** Direct WhatsApp chat integration (`wa.me`) with a pre-filled service inquiry message.
+- **Smart Cross-Device Email Handler:** Custom device detection via `navigator.userAgent`:
+  - On **Mobile & Tablets**: triggers native mail apps (Gmail, Apple Mail).
+  - On **Laptops & Desktops**: automatically launches Gmail Web Compose in a new browser tab to prevent silent Windows OS `mailto:` failures.
 
 ---
 
@@ -67,7 +80,4 @@ QuickShine Mobile Detailing brings professional vehicle restoration directly to 
 ├── script.js           # Vanilla JavaScript application logic
 ├── README.md           # Documentation
 └── .gitignore
-
-## 🌟 Live Demo
-*Deployed on Vercel:* **[https://your-project-name.vercel.app](https://your-project-name.vercel.app)**
 ```
