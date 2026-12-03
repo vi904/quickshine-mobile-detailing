@@ -6,7 +6,7 @@ A modern, responsive, high-converting landing page built for a mobile automotive
 
 ## 🌟 Live Demo
 
-_Deployed on Vercel:_ **[quickshine-mobile-detailing-vide9.vercel.app](quickshine-mobile-detailing-vide9.vercel.app)**
+_Deployed on Vercel:_ **[https://quickshine-mobile-detailing-vide9.vercel.app](https://quickshine-mobile-detailing-vide9.vercel.app)**
 
 ---
 
