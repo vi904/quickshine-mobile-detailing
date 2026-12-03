@@ -63,6 +63,13 @@ This project demonstrates core front-end software engineering competence using *
   - On **Mobile & Tablets**: triggers native mail apps (Gmail, Apple Mail).
   - On **Laptops & Desktops**: automatically launches Gmail Web Compose in a new browser tab to prevent silent Windows OS `mailto:` failures.
 
+### 6. Multi-Channel Lead Pipeline & Security
+
+- **Asynchronous Cloud Submission:** Posts form payloads via `fetch()` to a private Google Apps Script Web App, automatically logging inquiries to a Google Sheet and dispatching instant email notifications to the business.
+- **Cybersecurity Defenses:** Implements an invisible Honeypot trap to silently drop automated spam bots, and formula-injection sanitization to neutralize malicious spreadsheet characters (`=`, `+`, `-`, `@`).
+- **Dynamic WhatsApp Handoff:** Post-submission screen generates an instant, pre-formatted WhatsApp chat link containing the customer's full quotation summary for one-tap booking confirmation.
+- **Data Integrity & Normalization:** Strict Nigerian mobile prefix validation (`080`, `081`, `090`, `070`, `091`, `+234`) and automatic Name Title-Casing (e.g., auto-formatting `victor akande` into `Victor Akande`).
+
 ---
 
 ## 📁 Project Structure

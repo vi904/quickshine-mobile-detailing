@@ -917,6 +917,55 @@ a {
 
 
 /* ==============================
+   CYBERSECURITY: INVISIBLE HONEYPOT TRAP
+================================= */
+.honeypot-field {
+    opacity: 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 0;
+    width: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+/* ==============================
+   WHATSAPP CONFIRMATION BUTTON
+================================= */
+.btn-whatsapp-confirm {
+    background-color: #25D366;
+    /* Official WhatsApp Green */
+    color: #ffffff;
+    font-weight: 700;
+    width: 100%;
+    padding: 14px 20px;
+    font-size: 15px;
+    margin: 8px 0 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: var(--border-radius);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-whatsapp-confirm:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+    color: #ffffff;
+}
+
+/* Submit Button Disabled / Loading State */
+.form-submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* ==============================
    13. FAQ SECTION
 ================================= */
 .faq-section {

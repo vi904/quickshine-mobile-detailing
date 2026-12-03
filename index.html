@@ -86,7 +86,8 @@
                 <!-- Right Column: Visual -->
                 <div class="hero-image-wrapper">
                     <img src="assets/images/hero-detailing.jpg"
-                        alt="Professional automotive detailer precision-polishing a black car" class="hero-image" />
+                        alt="Professional automotive detailer precision-polishing a black car" class="hero-image"
+                        width="1200" height="800" />
                 </div>
             </div>
 
@@ -310,7 +311,7 @@
                             <li>Streak-free window cleaning</li>
                         </ul>
 
-                        <a href="#quote" class="btn btn-secondary package-btn">Select Basic</a>
+                        <a href="#quote" class="btn btn-secondary package-btn" data-package="basic">Select Basic</a>
                     </article>
 
                     <!-- Package 2: Premium (Featured / Best Value) -->
@@ -335,7 +336,7 @@
                             <li>3-month synthetic paint sealant</li>
                         </ul>
 
-                        <a href="#quote" class="btn btn-primary package-btn">Select Premium</a>
+                        <a href="#quote" class="btn btn-primary package-btn" data-package="premium">Select Premium</a>
                     </article>
 
                     <!-- Package 3: Complete -->
@@ -359,7 +360,8 @@
                             <li>6-month ceramic gloss protection</li>
                         </ul>
 
-                        <a href="#quote" class="btn btn-secondary package-btn">Select Complete</a>
+                        <a href="#quote" class="btn btn-secondary package-btn" data-package="complete">Select
+                            Complete</a>
                     </article>
 
                 </div>
@@ -396,30 +398,42 @@
                         <div class="feedback-icon" aria-hidden="true">✓</div>
                         <h3 class="feedback-title">Quotation Request Received!</h3>
                         <p class="feedback-message" id="feedback-message">
-                            Thank you! Your demo quotation request has been processed. In a live system,
-                            our team would confirm your booking via phone or email within 2 hours.
+                            Thank you! Your quotation details have been securely logged to our database, and our team
+                            has been notified.
                         </p>
-                        <button type="button" class="btn btn-primary" id="btn-reset-form">
-                            Submit Another Request
-                        </button>
+
+                        <!-- Direct WhatsApp Confirmation Handoff -->
+                        <a href="#" id="btn-whatsapp-confirm" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-whatsapp-confirm">
+                            💬 Finalize &amp; Chat on WhatsApp Now
+                        </a>
+
+                        <button type="button" class="btn btn-secondary" id="btn-reset-form">Submit Another
+                            Request</button>
                     </div>
 
                     <!-- The Interactive Form -->
                     <form class="quote-form" id="quote-form" novalidate>
+
+                        <!-- Anti-Bot Honeypot Security Field (Invisible to real users) -->
+                        <div class="honeypot-field" aria-hidden="true">
+                            <label for="company-trap">Leave this field blank</label>
+                            <input type="text" name="company_trap" id="company-trap" tabindex="-1" autocomplete="off" />
+                        </div>
 
                         <!-- Row 1: Name & Email -->
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="full-name">Full Name <span class="required">*</span></label>
                                 <input type="text" id="full-name" name="fullName" placeholder="e.g. Alex Johnson"
-                                    autocomplete="name" />
+                                    autocomplete="name" aria-describedby="name-error" />
                                 <span class="error-text" id="name-error" aria-live="polite"></span>
                             </div>
 
                             <div class="form-group">
                                 <label for="email">Email Address <span class="required">*</span></label>
                                 <input type="email" id="email" name="email" placeholder="e.g. alex@example.com"
-                                    autocomplete="email" />
+                                    autocomplete="email" aria-describedby="email-error" />
                                 <span class="error-text" id="email-error" aria-live="polite"></span>
                             </div>
                         </div>
@@ -428,14 +442,14 @@
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="phone">Phone Number <span class="required">*</span></label>
-                                <input type="tel" id="phone" name="phone" placeholder="e.g. +234 955-019-2834"
-                                    autocomplete="tel" />
+                                <input type="tel" id="phone" name="phone" placeholder="e.g. 0911 523 3089 or +234..."
+                                    autocomplete="tel" aria-describedby="phone-error" />
                                 <span class="error-text" id="phone-error" aria-live="polite"></span>
                             </div>
 
                             <div class="form-group">
                                 <label for="vehicle-type">Vehicle Type <span class="required">*</span></label>
-                                <select id="vehicle-type" name="vehicleType">
+                                <select id="vehicle-type" name="vehicleType" aria-describedby="vehicle-error">
                                     <option value="">Select vehicle type...</option>
                                     <option value="sedan">Sedan / Coupe / Hatchback</option>
                                     <option value="suv">Compact SUV / Crossover</option>
@@ -449,7 +463,7 @@
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="package-select">Selected Package <span class="required">*</span></label>
-                                <select id="package-select" name="packageSelect">
+                                <select id="package-select" name="packageSelect" aria-describedby="package-error">
                                     <option value="">Select a package...</option>
                                     <option value="basic">Basic Clean (₦25,000)</option>
                                     <option value="premium">Premium Detail (₦50,000)</option>
@@ -460,7 +474,7 @@
 
                             <div class="form-group">
                                 <label for="service-date">Preferred Date <span class="required">*</span></label>
-                                <input type="date" id="service-date" name="serviceDate" />
+                                <input type="date" id="service-date" name="serviceDate" aria-describedby="date-error" />
                                 <span class="error-text" id="date-error" aria-live="polite"></span>
                             </div>
                         </div>
@@ -469,7 +483,7 @@
                         <div class="form-group">
                             <label for="location">Service Location / Address <span class="required">*</span></label>
                             <input type="text" id="location" name="location"
-                                placeholder="e.g. 123 Maple Street, City (Driveway or Workplace)" />
+                                placeholder="e.g. 123 Maple Street, Ikeja, Lagos" aria-describedby="location-error" />
                             <span class="error-text" id="location-error" aria-live="polite"></span>
                         </div>
 
